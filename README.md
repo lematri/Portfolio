@@ -52,14 +52,15 @@ Individual first year project. A servo-driven gripper with a force sensor, OLED 
 
 ## Upcoming Projects
 
-### Robotic Light Sensitive Eye
+### Tuning UHF RFID Antennas with Hydrogels for Wearable Devices
+
 Final year project, University of Kent
 
-Retina scanners in high security settings can sometimes be fooled by a copy or photo of a person's eye, so some systems now shine a light and check that the pupil responds, to confirm it's a real person. This project will test how robust that check is by building a 3D printed artificial eye whose pupil responds to light in a realistic way.
-- Design a light sensitive circuit to detect changes in light level
-- Build a microscale bladder system to change the size of an artificial pupil in response to light
-- 3D print the eye and tune the pupil response to match a real eye as closely as possible
-- Areas: biomedical sensing, embedded systems, soft robotics, biometric security
+The frequency an RFID antenna works at depends on the materials around it, making it a challenge for wearable devices that sit close to the body. Hydrogels are soft and mostly water, they suit wearables but also have a strong effect on an antenna. Changing how they are made could be a way to control that effect. This project will measure the dielectric properties of alginate hydrogels across a range of frequencies and use the results to tune a UHF RFID antenna to the 865 to 868 MHz band.
+- Simulate UHF RFID antennas (865 to 868 MHz) in CST Studio Suite
+- Measure the dielectric properties of alginate hydrogels across different frequencies using dielectric probes
+- Use antenna equipment to test how the hydrogels affect antenna performance
+- Areas: RF and antenna design, wearable devices, electromagnetic simulation, materials characterisation, wireless sensing
   
 ## Technical Skills
 
