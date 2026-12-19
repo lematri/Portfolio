@@ -57,37 +57,37 @@ I carried out this project under the supervision of Viktorija Makavoraite, who o
 **1. Sensor model in CST Studio Suite**
 Interdigitated electrodes on the polyimide Petri dish base, inside the bounding box used by the electrostatic solver.
 
-![Sensor model in CST](images/sensor_model.png)
+![Sensor model in CST](sensor_model.png)
 
 **2. Electric field**
 Electric field vectors across the sensor, strongest in the gaps between the electrode fingers.
 
-![Electric field](images/electric_field.png)
+![Electric field](electric_field.png)
 
 **3. Electric potential distribution**
 Potential across the sensor surface, with the positive electrode (+0.5 V) in red and the negative electrode (-0.5 V) in blue.
 
-![Electric potential distribution](images/potential.png)
+![Electric potential distribution](potential.png)
 
 **4. Capacitance matrix results**
 Self and mutual capacitance values from the electrostatic solver.
 
-![Capacitance matrix results](images/capacitance_matrix.png)
+![Capacitance matrix results](capacitance_matrix.png)
 
 **5. Electrode port setup**
 Schematic view showing the Pos and Neg potential ports assigned to the two electrodes.
 
-![Electrode port setup](images/schematic_view.png)
+![Electrode port setup](schematic_view.png)
 
 **6. Adaptive meshing**
 Degrees of freedom across the 6 adaptive meshing passes.
 
-![Adaptive meshing](images/adaptive_meshing.png)
+![Adaptive meshing](adaptive_meshing.png)
 
 **7. Direct-write PCB printer**
 The Voltera V-One printer used to print the sensor design with conductive ink.
 
-![PCB printer](images/printer.png)
+![PCB printer](printer.png)
 
 ## Limitations
 - The printed sensor's capacitance wasn't measured, so the simulated value hasn't been compared against a real sensor yet
