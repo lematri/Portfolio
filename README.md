@@ -21,9 +21,10 @@ July 2 2026 to July 31 2026
 December 2024 to February 2025
 [View project](Capacitive%20cell%20growth%20sensor/)
 
-- Designed and simulated an interdigitated electrode capacitive sensor for monitoring human cell growth, then printed it using a direct-write PCB printer.
-- Simulated the electric field, potential distribution and capacitance matrix in CST Studio Suite
-- Found a mutual capacitance of about 35 pF between the electrodes
+- Designed a 3-finger interdigitated electrode capacitive sensor on a polyimide Petri dish base to monitor human cell growth
+- Ran electrostatic simulations in CST Studio Suite with adaptive meshing, extracting the electric field, potential distribution and capacitance matrix
+- Compared electrode finger width, height and gap, with the final design giving a mutual capacitance of about 35 pF
+- Printed the design in conductive ink using a Voltera V-One direct-write PCB printer
 - Skills: CST Studio Suite, electrostatic simulation, sensor design, printed electronics
 
 ## Projects
