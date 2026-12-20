@@ -12,11 +12,11 @@ This project was inspired by FinalSpark's Neuroplatform, a biocomputing system t
 The sensor was designed to monitor human cell growth in a Petri dish. As cells grow and cover the electrodes, they change the electric field between the electrode fingers, which changes the measured capacitance. The circular base was designed to fit inside the dish.
 
 ## My Role
-I carried out this project under the supervision of Viktorija Makavoraite, who oversaw the work and demonstrated the PCB printer.
+I carried out this project under the supervision of Viktorija Makavoraite.
 - Designed the interdigitated electrode geometry in CST Studio Suite
 - Set up the electrostatic simulation, including the materials, nutrient broth, boundary box and electrode potentials
 - Ran the simulations and extracted the electric field, potential distribution and capacitance matrix
-- Explored how finger width, height and gap affect capacitance in simulation before settling on the final design
+- Tested how finger width, height and gap affect capacitance in simulation before settling on the final design
 - Prepared the design for printing and learned how direct-write PCB printing works through a demonstration
 
 ## Sensor Model
