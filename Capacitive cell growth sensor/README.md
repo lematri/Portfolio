@@ -2,12 +2,9 @@
 
 Research internship, [University of kent] (December 2024 to Feburary 2025)
 
-## Summary
-- **Sensor:** interdigitated electrode (IDE) capacitive sensor with 3 fingers per electrode, on a polyimide Petri dish base
-- **Simulation:** electrostatic simulation in CST Studio Suite, with the dish filled with nutrient broth, giving the electric field, potential distribution and capacitance matrix
-- **Result:** mutual capacitance of about 35 pF between the two electrodes
-- **Fabrication:** printed using a Voltera V-One direct-write PCB printer
-- **Application:** monitoring human cell growth in a Petri dish filled with nutrient broth
+## Overview
+interdigitated electrode (IDE) capacitive sensor with 3 fingers per electrode applied to monitoring human cell growth, on a polyimide Petri dish base. Simulated with electrostatic simulation in CST Studio Suite, with the petri dish filled with nutrient broth, giving the electric field, potential distribution and capacitance matrix. The result was a mutual capacitance of about 35 pF between the two electrodes. Final sensor simulation was printed using a Voltera V-One direct-write PCB printer.
+
 
 ## Motivation
 This project was inspired by FinalSpark's Neuroplatform, a biocomputing system that uses living human brain organoids placed on multi electrode arrays (Jordan et al., 2024). The paper sparked my interest in how electrodes are designed to interface with biological systems, which led to this project on simulating and printing an interdigitated electrode capacitive sensor.
@@ -52,7 +49,7 @@ I carried out this project under the supervision of Viktorija Makavoraite, who o
 ## Fabrication
 - The sensor design was printed with a Voltera V-One direct-write PCB printer using conductive ink
 
-## Images
+## Figures
 
 **1. Sensor model in CST Studio Suite**
 Interdigitated electrodes on the polyimide Petri dish base, inside the bounding box used by the electrostatic solver.
